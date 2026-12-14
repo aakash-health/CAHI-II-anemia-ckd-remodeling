@@ -44,9 +44,5 @@ This notebook examines how anemia prevalence, its predictors, biomarker relation
 - Results tables: prevalence and correlation
 - Figures: prevalence forest plots, correlation heatmaps, SHAP plots, network-rewiring plots, t-SNE projection, Kaplan–Meier curves
 
-## Citation
-If you use this code, please cite:
-Adhya A, Banerjee N, Chatterjee P. Context-Aware Hematological Intelligence: II. Disease-Mediated Remodeling of Anemia in Chronic Kidney Disease. *ACS Digital Medical Engineering* (submitted).
-
 ## Contact
 Prathit Chatterjee (corresponding author): prathit.chatterjee@ihub-data.iiit.ac.in
